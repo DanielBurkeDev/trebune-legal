@@ -212,8 +212,16 @@ p { margin: 0; }
 .also .label { margin-right: 6px; }
 .tag { font-size: 14px; font-weight: 600; padding: 7px 12px; background: var(--surface-2); color: var(--text); }
 
+/* ---------- why I made it ---------- */
+.why { padding: 88px 0; }
+.why .wrap { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: start; }
+.why h2 { font-size: clamp(32px, 4.6vw, 56px); text-transform: uppercase; line-height: 0.95; }
+.why h2 em { font-style: normal; color: var(--primary); }
+.why .story { display: grid; gap: 18px; max-width: 36em; padding-left: 28px; border-left: 6px solid var(--primary-deep); color: var(--muted); }
+.why .lead { color: var(--text); font-size: 20px; line-height: 1.5; }
+
 /* ---------- community ---------- */
-.community { margin-top: 80px; background: var(--atlantic-bg); }
+.community { background: var(--atlantic-bg); }
 .community .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
 .community .label { color: var(--atlantic); }
 .community h2 { margin-top: 12px; font-size: clamp(30px, 4.2vw, 52px); text-transform: uppercase; line-height: 0.95; color: var(--on-atlantic); }
@@ -243,6 +251,9 @@ p { margin: 0; }
   .feature { grid-template-columns: 1fr; gap: 36px; padding: 44px 0; }
   .feature:nth-of-type(even) .feature-media { order: 0; }
   .feature .phone { max-width: 240px; }
+  .why { padding: 64px 0; }
+  .why .wrap { grid-template-columns: 1fr; gap: 28px; }
+  .why .story { padding-left: 20px; }
   .community .wrap { grid-template-columns: 1fr; }
   .community .actions { justify-self: start; }
   .features { padding-top: 72px; }
