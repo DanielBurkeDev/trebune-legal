@@ -12,7 +12,7 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
 
   // Each group's children come in one after another.
-  document.querySelectorAll('.section-head, .feature, .also, .community .wrap, .cta .wrap').forEach((group) => {
+  document.querySelectorAll('.section-head, .feature, .also, .why .wrap, .community .wrap, .cta .wrap').forEach((group) => {
     [...group.children].forEach((el, i) => {
       el.classList.add('reveal');
       el.style.setProperty('--d', `${Math.min(i, 6) * 0.08}s`);
