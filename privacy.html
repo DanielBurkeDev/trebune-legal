@@ -48,11 +48,12 @@
   <img class="logo" src="logo.png" alt="Trebune logo">
   <div class="brand"><a href="index.html">Trebune</a></div>
   <h1>Privacy Policy</h1>
-  <p class="effective">Effective date: 22 December 2026</p>
+  <p class="effective">Effective date: 29 December 2026</p>
 </header>
 
 <div class="callout">
-  <p><strong>What changed on 22 December 2026:</strong> Added a note on links to other apps and websites (section 4). Nothing new is collected.</p>
+  <p><strong>What changed on 29 December 2026:</strong> Described more fully what our service providers receive. Added Arcjet, which protects our server and was missing from the list. Corrected the crash report section: reports include a random ID for the installed app. Added how searches and server records work, and clearer steps for deleting your account. The app hasn't started collecting anything new.</p>
+  <p><strong>22 December 2026:</strong> Added a note on links to other apps and websites (section 4). Nothing new is collected.</p>
   <p><strong>21 December 2026:</strong> Added how we handle the details of skate groups and businesses listed in the app, including the person we deal with about each listing, which is never shown in the app. Nothing new is collected from app users.</p>
   <p><strong>20 November 2026:</strong> Added how we handle emails you send us, including the app and phone details that SEND FEEDBACK and "Info wrong?" put in the draft, and listed the services that carry and store our email. The app doesn't collect anything new.</p>
   <p><strong>19 November 2026:</strong> Listed MongoDB Atlas, which stores our database, as its own service provider (it was described under Render). Corrected where Render runs our server: the USA, not the EU, so transfers to it are covered by section 8. This page no longer loads fonts from Google. Nothing new is collected.</p>
@@ -77,7 +78,7 @@
 
 <h3>Content you create</h3>
 <ul>
-  <li><strong>Check-ins</strong> at skateparks, spots and shops.</li>
+  <li><strong>Check-ins</strong> at skateparks, spots, shops and events.</li>
   <li><strong>Favourites, star ratings and likes.</strong></li>
   <li><strong>Skate sessions</strong> you plan: session name, scheduled time, the venues on your route and notes. When you share a session, spot, event or trick list with a friend, we store who shared what with whom.</li>
   <li><strong>Friend connections</strong> (requests you send and accept) and <strong>trick lists</strong> you create or share.</li>
@@ -86,25 +87,29 @@
 
 <h3>Location</h3>
 <div class="callout">
-  <p><strong>Your location is never stored on our servers.</strong></p>
+  <p><strong>Your phone's location is never stored on our servers.</strong></p>
+  <p>Our sign-in provider (Clerk) works out an approximate location, your city and country, from your IP address when you sign in. This keeps accounts secure and doesn't use your phone's location.</p>
   <p>If you grant permission, the app reads your approximate location, on-device and only while you're using the app, to: sort spots by distance ("Near Me"), preview a route to a venue, and show local weather. We request balanced (not highest-precision) accuracy and never access location in the background.</p>
-  <p>The only times your location leaves your device are for the weather forecast. To work out your county, the app uses your phone's built-in place lookup (Apple on iPhone, Google on Android), which may send your location to them. The app then sends your county to <strong>Met Éireann</strong>. If that doesn't work, it sends your approximate latitude/longitude, rounded to about 10 km, to <strong>Open-Meteo</strong>. These requests are not tied to your account.</p>
+  <p>The only times your phone's location leaves your device are for the weather forecast. To work out your county, the app uses your phone's built-in place lookup (Apple on iPhone, Google on Android), which may send your location to them. The app then sends your county to <strong>Met Éireann</strong>. If that doesn't work, it sends your approximate latitude/longitude, rounded to about 10 km, to <strong>Open-Meteo</strong>. These requests are not tied to your account.</p>
 </div>
 
 <h3>Views</h3>
-<p>When you open a skatepark, spot, shop or event, we count <strong>one view per person per item per day</strong>, to show what's trending. To do that we store a one-way code (a hash) made from the date and your account ID, or from your IP address and app details (user agent) if you're not signed in. We don't store your IP address itself, and the code isn't saved on your profile. These records are deleted automatically after <strong>60 days</strong>.</p>
+<p>When you open a skatepark, spot, shop or event, we count <strong>one view per person per item per day</strong>, to show what's trending. To do that we store a one-way code (a hash) made from the date and your account ID, or from your IP address and app details (user agent) if you're not signed in. The record doesn't contain your IP address itself, and the code isn't saved on your profile. These records are deleted automatically after <strong>60 days</strong>.</p>
+
+<h3>Searches and server records</h3>
+<p>When you search for parks, spots, shops or people, the search is sent to our server. Our server host (Render) and our security provider (Arcjet) keep short-term records of requests to our server. These can include your <strong>IP address</strong>, your <strong>account ID</strong> if you're signed in, and <strong>what you searched for</strong>. We use them to keep the service secure and to fix problems, and they are normally deleted within about <strong>30 days</strong>.</p>
 
 <h3>Crash and performance data</h3>
-<p>If the app crashes or misbehaves, a technical report (stack trace, device model, OS version, app version) is sent to <strong>Sentry</strong>, hosted in the <strong>EU</strong>. We have configured Sentry so that it does <strong>not</strong> receive your IP address, email or device identifiers, and crash reports are not linked to your account.</p>
+<p>If the app crashes or misbehaves, a technical report (stack trace, device model, OS version, app version, and recent requests the app made, which can include a search) is sent to <strong>Sentry</strong>, hosted in the <strong>EU</strong>. We <strong>don't</strong> attach your name, email or account ID. Reports include a <strong>random ID</strong> created when the app is installed, which isn't linked to your account. We also send a small sample of performance data, such as how long screens take to load.</p>
 
 <h3>Emails you send us</h3>
 <p>If you email <a href="mailto:support@trebune.ie">support@trebune.ie</a> or <a href="mailto:privacy@trebune.ie">privacy@trebune.ie</a>, we receive your <strong>email address</strong>, your <strong>message</strong> and anything you <strong>attach</strong>.</p>
-<p><strong>SEND FEEDBACK</strong> (Profile tab) and <strong>"Info wrong?"</strong> (on parks, spots, shops and events) open a draft email in your own mail app. The draft already includes:</p>
+<p><strong>SEND FEEDBACK</strong> (Profile tab), <strong>"Info wrong?"</strong> (on parks, spots, shops and events), and <strong>"Got a photo? Send it in"</strong> (on places with no photo), open a draft email in your own mail app. The draft already includes:</p>
 <ul>
   <li>the app version;</li>
   <li>your phone's operating system and its version;</li>
   <li>on Android, the phone's make and model;</li>
-  <li>for "Info wrong?", the name and ID of the item you were looking at.</li>
+  <li>for "Info wrong?" and "Got a photo?", the name and ID of the item you were looking at.</li>
 </ul>
 <p>Nothing is sent until you press send, and you can change or delete any of it first. The app doesn't send these emails itself or add them to your account.</p>
 
@@ -138,21 +143,22 @@
 <div class="tablebox">
 <table>
   <tr><th>Service</th><th>Purpose</th><th>Data involved</th><th>Location</th></tr>
-  <tr><td>Clerk</td><td>Sign-up, sign-in, account security</td><td>Email, username, password, Google or Apple identity, avatar</td><td>USA*</td></tr>
-  <tr><td>Render</td><td>Runs our backend server</td><td>Your profile, the content you create and view counts, while the server handles them</td><td>USA*</td></tr>
+  <tr><td>Clerk</td><td>Sign-up, sign-in, account security</td><td>Email, username, password, Google or Apple identity, avatar; for each sign-in, IP address, approximate location (city and country) worked out from it, and device type</td><td>USA*</td></tr>
+  <tr><td>Render</td><td>Runs our backend server</td><td>Your profile, the content you create and view counts, while the server handles them; short-term server records</td><td>USA*</td></tr>
+  <tr><td>Arcjet</td><td>Protects our server from attacks and overuse</td><td>IP address, request details (including search text) and account ID, normally kept for up to 30 days</td><td>US company, may process data in other countries*</td></tr>
   <tr><td>MongoDB Atlas</td><td>Stores our database</td><td>Your profile, the content you create and view counts</td><td>EU region hosting, US company*</td></tr>
-  <tr><td>Sentry</td><td>Crash reporting</td><td>Technical crash data only (no IP/email/IDs)</td><td>EU</td></tr>
+  <tr><td>Sentry</td><td>Crash reporting</td><td>Technical crash and performance data, with a random ID for the installed app (we don't attach your name, email or account ID)</td><td>EU</td></tr>
   <tr><td>Cloudinary</td><td>Serves images in the app</td><td>Image delivery only</td><td>USA*</td></tr>
-  <tr><td>Google Maps</td><td>Renders the map (Android only)</td><td>Standard map-tile requests</td><td>USA*</td></tr>
+  <tr><td>Google Maps</td><td>Renders the map (Android only)</td><td>Map requests, including IP address, device details, an ID for the map software, how the map is used and crash data. Google also uses these to improve its own services</td><td>USA*</td></tr>
   <tr><td>Apple Maps</td><td>Renders the map (iOS only)</td><td>Standard map requests via iOS</td><td>USA*</td></tr>
   <tr><td>Met Éireann &amp; Open-Meteo</td><td>Weather forecast</td><td>Your county, or approximate coordinates (about 10 km), not linked to you</td><td>Ireland / EU</td></tr>
-  <tr><td>Expo (EAS)</td><td>App builds and over-the-air updates</td><td>Standard update requests</td><td>USA*</td></tr>
+  <tr><td>Expo (EAS)</td><td>App builds and over-the-air updates</td><td>Update requests, with a random ID for the installed app</td><td>USA*</td></tr>
   <tr><td>Discord</td><td>Alerts us when a new report arrives</td><td>The report's reason and type only (no names, details or content)</td><td>USA*</td></tr>
   <tr><td>Hosting Ireland</td><td>Receives email sent to our trebune.ie addresses and forwards it</td><td>Emails you send us</td><td>Ireland</td></tr>
   <tr><td>Google (Gmail)</td><td>Stores the email we receive and send</td><td>Emails you send us and our replies</td><td>USA*</td></tr>
 </table>
 </div>
-<p>* Where a provider is in the USA, transfers are safeguarded under the EU–US Data Privacy Framework and/or Standard Contractual Clauses (see section 8).</p>
+<p>* Where a provider is in the USA or another country outside the EEA, transfers are safeguarded under the EU–US Data Privacy Framework and/or Standard Contractual Clauses (see section 8).</p>
 <p><strong>Links to other services.</strong> Some screens link to other apps and websites, such as a park's website, an event's Instagram, a skater's YouTube video, directions in Google Maps or Apple Maps, or our Discord. Nothing is sent to them until you tap the link. Once you do, they handle your data under their own privacy policies, not this one.</p>
 
 <h2>5. What other users can see</h2>
@@ -165,6 +171,7 @@
   <li><strong>Account and content:</strong> kept while your account is active. When you delete your account, your profile and content are deleted from our backend.</li>
   <li><strong>Moderation records:</strong> if your account or content was subject to a moderation action (content removed or account banned), we keep a minimal record of that action for <strong>12 months</strong> after the action, even if you delete your account. This stops people deleting an account to wipe the record and signing up again. The record doesn't include a copy of the content. Reports about you that led to no action are deleted when you delete your account. Reports you made are kept with your name removed.</li>
   <li><strong>Views:</strong> deleted automatically after 60 days.</li>
+  <li><strong>Server records:</strong> normally deleted within about 30 days.</li>
   <li><strong>Listed groups:</strong> kept while the group is listed. When a group asks us to remove its listing, we delete it within one month, with its contact person, agreement date and notes. When the contact person changes, we replace their details. Emails with the group are kept as for any other email (above).</li>
   <li><strong>Emails:</strong> kept while we deal with your message, then for up to <strong>12 months</strong> after the last message in the conversation, so we can follow up on the same problem. Emails about a privacy request or a moderation decision are kept as long as we need them to show how we handled it.</li>
   <li><strong>Crash data:</strong> retained by Sentry for its standard rolling window (approximately 90 days), then deleted automatically.</li>
@@ -175,12 +182,20 @@
 <ul>
   <li><strong>Access</strong> the personal data we hold about you, and receive a <strong>copy</strong> of it (portability).</li>
   <li><strong>Correct</strong> your data — you can edit your username and avatar directly in the app.</li>
-  <li><strong>Delete</strong> your data — use <strong>Profile → Delete Account</strong> in the app, or email us and we'll do it for you.</li>
+  <li><strong>Delete</strong> your data — use <strong>Profile → Delete Account</strong> in the app, or email us and we'll do it for you. See <a href="#delete-account">Delete your account</a> below.</li>
   <li><strong>Withdraw consent</strong> for location at any time in your device settings.</li>
   <li><strong>Object to or restrict</strong> processing based on legitimate interests.</li>
   <li><strong>Complain</strong> to the Irish Data Protection Commission (<a href="https://www.dataprotection.ie" rel="noopener">dataprotection.ie</a>) or your local EU supervisory authority.</li>
 </ul>
 <p>To exercise any of these, email <a href="mailto:privacy@trebune.ie">privacy@trebune.ie</a>. We'll respond within one month.</p>
+
+<h3 id="delete-account">Delete your Trebune account</h3>
+<ul>
+  <li><strong>In the app:</strong> go to <strong>Profile → Delete Account</strong> and confirm.</li>
+  <li><strong>Without the app:</strong> email <a href="mailto:privacy@trebune.ie?subject=Delete%20my%20Trebune%20account">privacy@trebune.ie</a> from the address you signed up with, and give your username. We'll delete the account within one month.</li>
+</ul>
+<p>Deleting your account removes your profile, check-ins, favourites, ratings, likes, sessions, trick lists, friend connections and block list. We keep only what section 6 describes, such as a minimal record of a moderation action for 12 months.</p>
+<p>To delete some of your data without deleting your account, email the same address.</p>
 
 <h2>8. International transfers</h2>
 <p>Some of our providers (section 4) are US companies. Where personal data is transferred outside the EEA, it is protected by the <strong>EU–US Data Privacy Framework</strong> and/or the European Commission's <strong>Standard Contractual Clauses</strong>, as implemented in each provider's data processing agreement.</p>
